@@ -1,14 +1,14 @@
 {
-    "id": "2655",
-    "date": "2026-12-16 07:30:00",
+    "id": "2659",
+    "date": "2026-12-16 15:59:00",
     "chitiet": [
         {
             "idloaivang": [
                 "10"
             ],
             "loaivang": "Nhẫn Trơn 24K",
-            "giaban": "12400000",
-            "giamua": "12050000",
+            "giaban": "12300000",
+            "giamua": "11950000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -17,8 +17,8 @@
                 "61"
             ],
             "loaivang": "Vàng 24K",
-            "giaban": "12400000",
-            "giamua": "12050000",
+            "giaban": "12300000",
+            "giamua": "11950000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -27,8 +27,8 @@
                 "4"
             ],
             "loaivang": "Vàng 990",
-            "giaban": "12250000",
-            "giamua": "11850000",
+            "giaban": "12150000",
+            "giamua": "11750000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -37,8 +37,8 @@
                 "1"
             ],
             "loaivang": "Vàng 18K 750",
-            "giaban": "9282000",
-            "giamua": "8732000",
+            "giaban": "9243000",
+            "giamua": "8693000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -47,8 +47,8 @@
                 "46"
             ],
             "loaivang": "Vàng Trắng AU750",
-            "giaban": "9282000",
-            "giamua": "8732000",
+            "giaban": "9243000",
+            "giamua": "8693000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
