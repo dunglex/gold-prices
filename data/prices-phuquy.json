@@ -4,31 +4,31 @@
   "data" : [ {
     "idx" : "1",
     "name" : "Bạc PQ",
-    "priceChangePercent" : 0.76,
-    "priceBuyTael" : 1537000.0,
-    "priceSellTael" : 1585000.0,
+    "priceChangePercent" : -0.32,
+    "priceBuyTael" : 1533000.0,
+    "priceSellTael" : 1580000.0,
     "id" : "B",
-    "buyprice" : 153700.0,
-    "sellprice" : 158500.0,
+    "buyprice" : 153300.0,
+    "sellprice" : 158000.0,
     "unit_name" : "Chỉ"
   }, {
     "idx" : "2",
     "name" : "Vàng PQ",
-    "priceChangePercent" : 0.0,
-    "priceBuyTael" : 131500000.0,
-    "priceSellTael" : 135000000.0,
+    "priceChangePercent" : -0.37,
+    "priceBuyTael" : 131000000.0,
+    "priceSellTael" : 134500000.0,
     "id" : "V",
-    "buyprice" : 13150000.0,
-    "sellprice" : 13500000.0,
+    "buyprice" : 13100000.0,
+    "sellprice" : 13450000.0,
     "unit_name" : "Chỉ"
   }, {
     "idx" : "3",
     "name" : "SJC           ",
     "priceChangePercent" : 0.0,
-    "priceBuyTael" : 131500000.0,
+    "priceBuyTael" : 131000000.0,
     "priceSellTael" : 135500000.0,
     "id" : "S",
-    "buyprice" : 13150000.0,
+    "buyprice" : 13100000.0,
     "sellprice" : 13550000.0,
     "unit_name" : "Chỉ"
   } ]
