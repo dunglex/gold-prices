@@ -1,7 +1,17 @@
 {
-    "id": "2660",
-    "date": "2026-12-18 09:30:00",
+    "id": "2665",
+    "date": "2026-12-19 07:31:00",
     "chitiet": [
+        {
+            "idloaivang": [
+                "87"
+            ],
+            "loaivang": "Vàng Đại Cát 24K",
+            "giaban": "12860000",
+            "giamua": "12510000",
+            "chihiengiaban": 0,
+            "chihiengiamua": 0
+        },
         {
             "idloaivang": [
                 "10"
