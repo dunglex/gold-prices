@@ -1,6 +1,6 @@
 <!--For reference only. Only one request every 5 minutes!-->
 <ExrateList>
-  <DateTime>12/21/2026 10:02:32 AM</DateTime>
+  <DateTime>12/21/2026 5:26:35 PM</DateTime>
   <Exrate CurrencyCode="AUD" CurrencyName="AUSTRALIAN DOLLAR   " Buy="16,470.93" Transfer="16,637.31" Sell="17,170.31" />
   <Exrate CurrencyCode="CAD" CurrencyName="CANADIAN DOLLAR     " Buy="17,666.89" Transfer="17,845.34" Sell="18,417.05" />
   <Exrate CurrencyCode="CHF" CurrencyName="SWISS FRANC         " Buy="29,351.08" Transfer="29,647.56" Sell="30,597.37" />
