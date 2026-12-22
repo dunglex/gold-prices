@@ -4,12 +4,12 @@
   "data" : [ {
     "idx" : "1",
     "name" : "Bạc PQ",
-    "priceChangePercent" : -1.83,
-    "priceBuyTael" : 1512000.0,
-    "priceSellTael" : 1559000.0,
+    "priceChangePercent" : -2.46,
+    "priceBuyTael" : 1503000.0,
+    "priceSellTael" : 1549000.0,
     "id" : "B",
-    "buyprice" : 151200.0,
-    "sellprice" : 155900.0,
+    "buyprice" : 150300.0,
+    "sellprice" : 154900.0,
     "unit_name" : "Chỉ"
   }, {
     "idx" : "2",
