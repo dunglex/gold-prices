@@ -14,12 +14,12 @@
   }, {
     "idx" : "2",
     "name" : "Vàng PQ",
-    "priceChangePercent" : -0.15,
-    "priceBuyTael" : 129800000.0,
-    "priceSellTael" : 133300000.0,
+    "priceChangePercent" : 0.0,
+    "priceBuyTael" : 130000000.0,
+    "priceSellTael" : 133500000.0,
     "id" : "V",
-    "buyprice" : 12980000.0,
-    "sellprice" : 13330000.0,
+    "buyprice" : 13000000.0,
+    "sellprice" : 13350000.0,
     "unit_name" : "Chỉ"
   }, {
     "idx" : "3",
