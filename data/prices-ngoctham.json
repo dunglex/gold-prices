@@ -1,14 +1,14 @@
 {
-    "id": "2683",
-    "date": "2026-12-25 07:30:00",
+    "id": "2688",
+    "date": "2026-12-25 17:48:00",
     "chitiet": [
         {
             "idloaivang": [
                 "87"
             ],
             "loaivang": "Vàng Đại Cát 24K",
-            "giaban": "12760000",
-            "giamua": "12410000",
+            "giaban": "12860000",
+            "giamua": "12510000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -17,8 +17,8 @@
                 "10"
             ],
             "loaivang": "Nhẫn Trơn 24K",
-            "giaban": "12200000",
-            "giamua": "11850000",
+            "giaban": "12300000",
+            "giamua": "11950000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -27,8 +27,8 @@
                 "61"
             ],
             "loaivang": "Vàng 24K",
-            "giaban": "12200000",
-            "giamua": "11850000",
+            "giaban": "12300000",
+            "giamua": "11950000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -37,8 +37,8 @@
                 "4"
             ],
             "loaivang": "Vàng 990",
-            "giaban": "12050000",
-            "giamua": "11650000",
+            "giaban": "12150000",
+            "giamua": "11750000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -47,8 +47,8 @@
                 "1"
             ],
             "loaivang": "Vàng 18K 750",
-            "giaban": "9181000",
-            "giamua": "8631000",
+            "giaban": "9204000",
+            "giamua": "8654000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -57,8 +57,8 @@
                 "46"
             ],
             "loaivang": "Vàng Trắng AU750",
-            "giaban": "9181000",
-            "giamua": "8631000",
+            "giaban": "9204000",
+            "giamua": "8654000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -67,8 +67,8 @@
                 "58"
             ],
             "loaivang": "Vàng Miếng SJC (Loại 10 chỉ)",
-            "giaban": "13450000",
-            "giamua": "13050000",
+            "giaban": "13500000",
+            "giamua": "13100000",
             "chihiengiaban": "0",
             "chihiengiamua": "0"
         }
