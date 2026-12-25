@@ -1,35 +1,9 @@
 {
-  "errorCode" : "0",
-  "message" : "Thành công",
-  "data" : [ {
-    "idx" : "1",
-    "name" : "Bạc PQ",
-    "priceChangePercent" : 1.41,
-    "priceBuyTael" : 1534000.0,
-    "priceSellTael" : 1581000.0,
-    "id" : "B",
-    "buyprice" : 153400.0,
-    "sellprice" : 158100.0,
-    "unit_name" : "Chỉ"
-  }, {
-    "idx" : "2",
-    "name" : "Vàng PQ",
-    "priceChangePercent" : 0.75,
-    "priceBuyTael" : 131000000.0,
-    "priceSellTael" : 134500000.0,
-    "id" : "V",
-    "buyprice" : 13100000.0,
-    "sellprice" : 13450000.0,
-    "unit_name" : "Chỉ"
-  }, {
-    "idx" : "3",
-    "name" : "SJC           ",
-    "priceChangePercent" : 0.74,
-    "priceBuyTael" : 131000000.0,
-    "priceSellTael" : 135500000.0,
-    "id" : "S",
-    "buyprice" : 13100000.0,
-    "sellprice" : 13550000.0,
-    "unit_name" : "Chỉ"
-  } ]
+  "type" : "https://www.jhipster.tech/problem/problem-with-message",
+  "title" : "Internal Server Error",
+  "status" : 500,
+  "detail" : "finishConnect(..) failed: Connection refused",
+  "instance" : "/jewelry/product-payment-service/api/products/get-price",
+  "message" : "error.http.500",
+  "path" : "http://be.phuquy.com.vn/jewelry/product-payment-service/api/products/get-price"
 }
