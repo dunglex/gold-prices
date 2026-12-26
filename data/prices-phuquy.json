@@ -4,7 +4,7 @@
   "data" : [ {
     "idx" : "1",
     "name" : "Bạc PQ",
-    "priceChangePercent" : 0.51,
+    "priceChangePercent" : 0.0,
     "priceBuyTael" : 1541000.0,
     "priceSellTael" : 1589000.0,
     "id" : "B",
@@ -14,7 +14,7 @@
   }, {
     "idx" : "2",
     "name" : "Vàng PQ",
-    "priceChangePercent" : -0.37,
+    "priceChangePercent" : 0.0,
     "priceBuyTael" : 130500000.0,
     "priceSellTael" : 134000000.0,
     "id" : "V",
