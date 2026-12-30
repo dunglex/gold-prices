@@ -1,25 +1,25 @@
 <!--For reference only. Only one request every 5 minutes!-->
 <ExrateList>
-  <DateTime>12/30/2026 9:51:06 AM</DateTime>
-  <Exrate CurrencyCode="AUD" CurrencyName="AUSTRALIAN DOLLAR   " Buy="16,480.04" Transfer="16,646.50" Sell="17,179.89" />
-  <Exrate CurrencyCode="CAD" CurrencyName="CANADIAN DOLLAR     " Buy="17,592.51" Transfer="17,770.21" Sell="18,339.61" />
-  <Exrate CurrencyCode="CHF" CurrencyName="SWISS FRANC         " Buy="29,229.61" Transfer="29,524.85" Sell="30,470.89" />
-  <Exrate CurrencyCode="CNY" CurrencyName="YUAN RENMINBI       " Buy="3,804.66" Transfer="3,843.09" Sell="3,966.24" />
-  <Exrate CurrencyCode="DKK" CurrencyName="DANISH KRONE        " Buy="-" Transfer="3,630.05" Sell="3,768.91" />
-  <Exrate CurrencyCode="EUR" CurrencyName="EURO                " Buy="26,933.45" Transfer="27,205.50" Sell="28,353.85" />
-  <Exrate CurrencyCode="GBP" CurrencyName="POUND STERLING      " Buy="32,257.77" Transfer="32,583.60" Sell="33,627.65" />
-  <Exrate CurrencyCode="HKD" CurrencyName="HONGKONG DOLLAR     " Buy="3,225.19" Transfer="3,257.77" Sell="3,382.40" />
-  <Exrate CurrencyCode="INR" CurrencyName="INDIAN RUPEE        " Buy="-" Transfer="276.49" Sell="288.40" />
-  <Exrate CurrencyCode="JPY" CurrencyName="YEN                 " Buy="153.94" Transfer="155.50" Sell="164.54" />
-  <Exrate CurrencyCode="KRW" CurrencyName="KOREAN WON          " Buy="16.84" Transfer="18.71" Sell="20.30" />
-  <Exrate CurrencyCode="KWD" CurrencyName="KUWAITI DINAR       " Buy="-" Transfer="83,399.89" Sell="87,443.58" />
-  <Exrate CurrencyCode="MYR" CurrencyName="MALAYSIAN RINGGIT   " Buy="-" Transfer="6,201.54" Sell="6,336.55" />
-  <Exrate CurrencyCode="NOK" CurrencyName="NORWEGIAN KRONER    " Buy="-" Transfer="2,549.15" Sell="2,657.28" />
-  <Exrate CurrencyCode="RUB" CurrencyName="RUSSIAN RUBLE       " Buy="-" Transfer="301.99" Sell="334.29" />
-  <Exrate CurrencyCode="SAR" CurrencyName="SAUDI RIAL          " Buy="-" Transfer="6,897.92" Sell="7,194.90" />
-  <Exrate CurrencyCode="SEK" CurrencyName="SWEDISH KRONA       " Buy="-" Transfer="2,413.80" Sell="2,516.19" />
-  <Exrate CurrencyCode="SGD" CurrencyName="SINGAPORE DOLLAR    " Buy="19,474.71" Transfer="19,671.42" Sell="20,342.39" />
-  <Exrate CurrencyCode="THB" CurrencyName="THAILAND BAHT       " Buy="675.73" Transfer="750.82" Sell="782.66" />
-  <Exrate CurrencyCode="USD" CurrencyName="US DOLLAR           " Buy="25,800.00" Transfer="25,830.00" Sell="26,210.00" />
+  <DateTime>12/30/2026 5:15:00 PM</DateTime>
+  <Exrate CurrencyCode="AUD" CurrencyName="AUSTRALIAN DOLLAR   " Buy="16,407.85" Transfer="16,573.59" Sell="17,104.69" />
+  <Exrate CurrencyCode="CAD" CurrencyName="CANADIAN DOLLAR     " Buy="17,555.03" Transfer="17,732.35" Sell="18,300.59" />
+  <Exrate CurrencyCode="CHF" CurrencyName="SWISS FRANC         " Buy="29,176.76" Transfer="29,471.47" Sell="30,415.89" />
+  <Exrate CurrencyCode="CNY" CurrencyName="YUAN RENMINBI       " Buy="3,798.83" Transfer="3,837.20" Sell="3,960.16" />
+  <Exrate CurrencyCode="DKK" CurrencyName="DANISH KRONE        " Buy="-" Transfer="3,623.01" Sell="3,761.62" />
+  <Exrate CurrencyCode="EUR" CurrencyName="EURO                " Buy="26,881.65" Transfer="27,153.18" Sell="28,299.41" />
+  <Exrate CurrencyCode="GBP" CurrencyName="POUND STERLING      " Buy="32,198.26" Transfer="32,523.50" Sell="33,565.72" />
+  <Exrate CurrencyCode="HKD" CurrencyName="HONGKONG DOLLAR     " Buy="3,218.21" Transfer="3,250.72" Sell="3,375.08" />
+  <Exrate CurrencyCode="INR" CurrencyName="INDIAN RUPEE        " Buy="-" Transfer="275.75" Sell="287.62" />
+  <Exrate CurrencyCode="JPY" CurrencyName="YEN                 " Buy="153.92" Transfer="155.48" Sell="164.52" />
+  <Exrate CurrencyCode="KRW" CurrencyName="KOREAN WON          " Buy="16.87" Transfer="18.74" Sell="20.33" />
+  <Exrate CurrencyCode="KWD" CurrencyName="KUWAITI DINAR       " Buy="-" Transfer="83,212.68" Sell="87,247.56" />
+  <Exrate CurrencyCode="MYR" CurrencyName="MALAYSIAN RINGGIT   " Buy="-" Transfer="6,179.93" Sell="6,314.50" />
+  <Exrate CurrencyCode="NOK" CurrencyName="NORWEGIAN KRONER    " Buy="-" Transfer="2,543.38" Sell="2,651.27" />
+  <Exrate CurrencyCode="RUB" CurrencyName="RUSSIAN RUBLE       " Buy="-" Transfer="299.40" Sell="331.42" />
+  <Exrate CurrencyCode="SAR" CurrencyName="SAUDI RIAL          " Buy="-" Transfer="6,881.90" Sell="7,178.21" />
+  <Exrate CurrencyCode="SEK" CurrencyName="SWEDISH KRONA       " Buy="-" Transfer="2,406.81" Sell="2,508.91" />
+  <Exrate CurrencyCode="SGD" CurrencyName="SINGAPORE DOLLAR    " Buy="19,443.23" Transfer="19,639.63" Sell="20,309.57" />
+  <Exrate CurrencyCode="THB" CurrencyName="THAILAND BAHT       " Buy="674.04" Transfer="748.93" Sell="780.70" />
+  <Exrate CurrencyCode="USD" CurrencyName="US DOLLAR           " Buy="25,750.00" Transfer="25,780.00" Sell="26,160.00" />
   <Source>Joint Stock Commercial Bank for Foreign Trade of Vietnam - Vietcombank</Source>
 </ExrateList>
