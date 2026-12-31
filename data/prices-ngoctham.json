@@ -1,14 +1,14 @@
 {
-    "id": "2709",
-    "date": "2026-12-31 10:09:00",
+    "id": "2710",
+    "date": "2026-12-31 10:43:00",
     "chitiet": [
         {
             "idloaivang": [
                 "87"
             ],
             "loaivang": "Vàng Đại Cát 24K",
-            "giaban": "12660000",
-            "giamua": "12310000",
+            "giaban": "12760000",
+            "giamua": "12410000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -17,8 +17,8 @@
                 "10"
             ],
             "loaivang": "Nhẫn Trơn 24K",
-            "giaban": "12100000",
-            "giamua": "11750000",
+            "giaban": "12200000",
+            "giamua": "11850000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -27,8 +27,8 @@
                 "61"
             ],
             "loaivang": "Vàng 24K",
-            "giaban": "12100000",
-            "giamua": "11750000",
+            "giaban": "12200000",
+            "giamua": "11850000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -37,8 +37,8 @@
                 "4"
             ],
             "loaivang": "Vàng 990",
-            "giaban": "11950000",
-            "giamua": "11550000",
+            "giaban": "12050000",
+            "giamua": "11650000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
