@@ -1,14 +1,14 @@
 {
-    "id": "2714",
-    "date": "2027-01-02 07:16:00",
+    "id": "2716",
+    "date": "2027-01-02 11:55:00",
     "chitiet": [
         {
             "idloaivang": [
                 "87"
             ],
             "loaivang": "Vàng Đại Cát 24K",
-            "giaban": "12860000",
-            "giamua": "12510000",
+            "giaban": "12810000",
+            "giamua": "12460000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -17,8 +17,8 @@
                 "10"
             ],
             "loaivang": "Nhẫn Trơn 24K",
-            "giaban": "12300000",
-            "giamua": "11950000",
+            "giaban": "12250000",
+            "giamua": "11900000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -27,8 +27,8 @@
                 "61"
             ],
             "loaivang": "Vàng 24K",
-            "giaban": "12300000",
-            "giamua": "11950000",
+            "giaban": "12250000",
+            "giamua": "11900000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -37,8 +37,8 @@
                 "4"
             ],
             "loaivang": "Vàng 990",
-            "giaban": "12150000",
-            "giamua": "11750000",
+            "giaban": "12100000",
+            "giamua": "11700000",
             "chihiengiaban": 0,
             "chihiengiamua": 0
         },
@@ -67,8 +67,8 @@
                 "58"
             ],
             "loaivang": "Vàng Miếng SJC (Loại 10 chỉ)",
-            "giaban": "13250000",
-            "giamua": "12850000",
+            "giaban": "13300000",
+            "giamua": "12900000",
             "chihiengiaban": "0",
             "chihiengiamua": "0"
         }
